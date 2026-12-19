@@ -5,7 +5,7 @@ Greeting you fine specimen 🎩!
 This is Ragav.
 
 A BSc (Hons) Computer Science student at IIT in Colombo, Sri Lanka (affiliated with the University of Westminster, UK).
-I focus on cybersecurity, OSINT, networking, and Python automation—learning how systems work under the hood so I can secure them.
+I focus on cybersecurity, OSINT, networking, and Python automation. Learning how systems work under the hood so I can secure them.
 
 So what am I aspiring to do as of now?
 • Offensive & Web Security: Practicing reconnaissance, vulnerability analysis, and the OWASP Top 10 through hands-on labs.
